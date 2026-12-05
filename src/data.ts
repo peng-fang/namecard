@@ -107,7 +107,7 @@ export const timeline: TimelineEntry[] = [
     period: "2026.05 - 2026.08",
     title: "抖音集团（成都）· AI 训练实习生",
     description:
-      "参与抖音 AI 能力训练数据与评测体系建设，围绕内容理解、搜索问答等场景，负责高质量样本生产、评测基准设计与 badcase 归因。",
+      "参与抖音 AI 模型训练数据与评测体系建设，围绕内容理解、搜索问答等场景，负责高质量样本生产、评测基准设计与 badcase 归因。",
     tag: "Industry",
   },
   {
