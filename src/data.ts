@@ -97,18 +97,18 @@ export const timeline: TimelineEntry[] = [
     tag: "Research",
   },
   {
-    period: "硕士",
-    title: "香港大学 · 计算机科学",
-    description:
-      "拓展计算机科学视野，在更开放的环境中深化技术认知与国际化思考。",
-    tag: "Growth",
-  },
-  {
     period: "2026.05 - 2026.08",
     title: "抖音集团（成都）· AI 训练实习生",
     description:
       "参与抖音 AI 模型训练数据与评测体系建设，围绕内容理解、搜索问答等场景，负责高质量样本生产、评测基准设计与 badcase 归因。",
     tag: "Industry",
+  },
+  {
+    period: "硕士",
+    title: "香港大学 · 计算机科学",
+    description:
+      "拓展计算机科学视野，在更开放的环境中深化技术认知与国际化思考。",
+    tag: "Growth",
   },
   {
     period: "现在",

@@ -721,6 +721,36 @@ a {
   left: -17px;
 }
 
+/* Keep the master's card on the left and the internship on the right,
+   while the sequence numbers and vertical offsets are swapped. */
+@media (min-width: 621px) {
+  .timeline-card:nth-of-type(3) {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: 18px;
+  }
+
+  .timeline-card:nth-of-type(3) .timeline-node {
+    right: auto;
+    left: -17px;
+  }
+
+  .timeline-card:nth-of-type(4) {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 95px;
+    margin-right: 18px;
+    margin-left: 0;
+  }
+
+  .timeline-card:nth-of-type(4) .timeline-node {
+    right: -17px;
+    left: auto;
+  }
+}
+
 .timeline-meta {
   display: flex;
   margin-bottom: 28px;
