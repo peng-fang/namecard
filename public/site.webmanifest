@@ -1,7 +1,7 @@
 {
-  "name": "彭方 · 个人电子名片",
-  "short_name": "彭方",
-  "description": "彭方（Peng Fang）的个人电子名片：学生、程序员、连续创业者、技术爱好者与极客。",
+  "name": "Peng Fang · 个人电子名片",
+  "short_name": "Peng Fang",
+  "description": "Peng Fang 的个人电子名片：学生、程序员、连续创业者、技术爱好者与极客。",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",

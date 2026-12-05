@@ -30,7 +30,7 @@ export type ResumeProject = {
 };
 
 export const profile = {
-  name: "彭方",
+  name: "Peng Fang",
   englishName: "Peng Fang",
   roles: ["学生", "程序员", "连续创业者", "技术爱好者与极客"],
   summary:
@@ -90,6 +90,13 @@ export const timeline: TimelineEntry[] = [
     },
   },
   {
+    period: "2024.07 - 2024.12",
+    title: "中国科学院计算技术研究所 · 科研项目",
+    description:
+      "参与车道检测模型的轻量化与精度优化，围绕量化、剪枝和自注意力机制开展实验，验证资源受限场景下的实时性与泛化能力。",
+    tag: "Research",
+  },
+  {
     period: "硕士",
     title: "香港大学 · 计算机科学",
     description:
@@ -97,18 +104,18 @@ export const timeline: TimelineEntry[] = [
     tag: "Growth",
   },
   {
+    period: "2026.05 - 2026.08",
+    title: "抖音集团（成都）· AI 训练实习生",
+    description:
+      "参与抖音 AI 能力训练数据与评测体系建设，围绕内容理解、搜索问答等场景，负责高质量样本生产、评测基准设计与 badcase 归因。",
+    tag: "Industry",
+  },
+  {
     period: "现在",
     title: "AI 应用编程与算法",
     description:
       "深入学习 AI 应用编程、Vibe Coding 与 AI 算法，探索新一代软件开发方式。",
     tag: "AI Native",
-  },
-  {
-    period: "下一站",
-    title: "深入科技行业",
-    description:
-      "计划进入科技大厂实践，观察行业现状与 AI 科技进展，寻找有价值的创业切入点。",
-    tag: "Next",
   },
   {
     period: "未来",
@@ -195,5 +202,20 @@ export const resumeProjects: ResumeProject[] = [
       "使用 Python 完成数据处理、模型求解、统计检验与 SPD 曲线、收敛曲线等可视化。",
     ],
     stack: ["Python", "Genetic Algorithm", "Statistical Testing", "Matplotlib", "Optimization"],
+  },
+  {
+    category: "抖音集团（成都）· AI 训练",
+    title: "AI 训练实习生",
+    meta: "2026.05 - 2026.08",
+    description:
+      "参与抖音 AI 模型训练数据与评测体系建设，覆盖内容理解、搜索问答与多轮对话场景，负责高质量样本生产、评测基准设计和 badcase 归因。",
+    points: [
+      "拆解内容理解与搜索问答的标注规范，设计指令、Prompt 和多轮对话样本模板；使用 Python、Pandas 与 SQL 完成多源语料清洗、去重、脱敏和难度分层，沉淀可复用的数据处理脚本。",
+      "搭建覆盖准确性、完整性、相关性与安全性的评测 rubric，结合规则校验、LLM-as-judge 与人工抽检批量评估模型输出，定位幻觉、漏召回和指令遵循问题。",
+      "参与 SFT 数据配比与 Prompt 迭代实验，跟踪版本指标并输出 badcase 归因报告，推动算法、产品和运营团队完成多轮优化。",
+      "开发标注辅助脚本与质量看板，将重复性数据质检流程自动化，提升样本交付效率与一致性。",
+      "参与需求评审与验收，对齐训练数据与线上场景分布，保障模型迭代的可复现性。",
+    ],
+    stack: ["Python", "SQL", "Prompt Engineering", "LLM Evaluation", "SFT", "Pandas", "LLM-as-judge"],
   },
 ];

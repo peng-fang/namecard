@@ -109,7 +109,7 @@ function Hero() {
       <div className="hero-orb hero-orb-two" />
       <p className="hero-kicker reveal">HELLO, I AM</p>
       <h1 className="reveal reveal-delay-one">
-        彭方<span className="hero-dot">。</span>
+        Peng Fang<span className="hero-dot">.</span>
       </h1>
       <div aria-label="职业身份" className="role-list reveal reveal-delay-two">
         {profile.roles.map((role) => (
@@ -195,7 +195,7 @@ function IdentityCarousel() {
       </div>
 
       <div
-        aria-label="彭方的四种身份"
+        aria-label="Peng Fang 的四种身份"
         aria-roledescription="轮播图"
         className="carousel"
         onBlur={() => setPaused(false)}
@@ -240,7 +240,7 @@ function IdentityCarousel() {
                   <span>PF</span>
                 </div>
                 <img
-                  alt={`${profile.name}作为${identity.title}的卡通插画`}
+                  alt={`${profile.name} · ${identity.title} 插画`}
                   draggable="false"
                   loading={itemIndex === 0 ? "eager" : "lazy"}
                   onError={(event) => {

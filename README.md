@@ -1,10 +1,10 @@
-# 彭方 · 个人电子名片
+# Peng Fang · 个人电子名片
 
 <p align="center"><strong>学生 / 程序员 / 连续创业者 / 技术爱好者与极客</strong></p>
 
 <p align="center">
   <a href="https://peng-fang.github.io/namecard/">
-    <img src="public/og-cover.png" alt="点击打开彭方的在线名片" width="100%" />
+    <img src="public/og-cover.png" alt="点击打开 Peng Fang 的在线名片" width="100%" />
   </a>
 </p>
 

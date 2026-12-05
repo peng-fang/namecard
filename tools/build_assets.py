@@ -28,7 +28,6 @@ SOURCE = ROOT / "design" / "illustrations"
 PUBLIC = ROOT / "public"
 CARD_URL = "https://peng-fang.github.io/namecard/"
 
-CJK_BOLD = Path(r"C:\Windows\Fonts\msyhbd.ttc")
 CJK_REGULAR = Path(r"C:\Windows\Fonts\msyh.ttc")
 LATIN_BOLD = Path(r"C:\Windows\Fonts\segoeuib.ttf")
 LATIN_REGULAR = Path(r"C:\Windows\Fonts\segoeui.ttf")
@@ -119,16 +118,16 @@ def build_og_cover() -> None:
     for y in range(0, height, 48):
         draw.line((0, y, width, y), fill=(255, 255, 255, 7))
 
-    title_font = ImageFont.truetype(str(CJK_BOLD), 176)
+    title_font = ImageFont.truetype(str(LATIN_BOLD), 118)
     kicker_font = ImageFont.truetype(str(LATIN_BOLD), 25)
     role_font = ImageFont.truetype(str(CJK_REGULAR), 31)
     small_font = ImageFont.truetype(str(LATIN_REGULAR), 26)
     url_font = ImageFont.truetype(str(LATIN_BOLD), 28)
 
-    draw.text((86, 74), "PENG FANG  /  DIGITAL NAME CARD", font=kicker_font, fill=(120, 190, 255, 235))
-    draw.text((80, 128), "彭方", font=title_font, fill=(246, 248, 255, 255))
-    dot_x = 80 + draw.textlength("彭方", font=title_font)
-    draw.text((dot_x, 128), "。", font=title_font, fill=(65, 168, 255, 255))
+    draw.text((86, 74), "DIGITAL NAME CARD  /  AI · PRODUCT · VENTURE", font=kicker_font, fill=(120, 190, 255, 235))
+    draw.text((80, 128), "Peng Fang", font=title_font, fill=(246, 248, 255, 255))
+    dot_x = 80 + draw.textlength("Peng Fang", font=title_font)
+    draw.text((dot_x, 128), ".", font=title_font, fill=(65, 168, 255, 255))
 
     draw.text((90, 372), "学生  ·  程序员  ·  连续创业者  ·  技术爱好者与极客", font=role_font, fill=(186, 199, 226, 255))
     draw.text(
@@ -159,9 +158,9 @@ def build_vcard() -> None:
     lines = [
         "BEGIN:VCARD",
         "VERSION:3.0",
-        "N:彭;方;;;",
-        "FN:彭方",
-        "NICKNAME:Peng Fang",
+        "N:Fang;Peng;;;",
+        "FN:Peng Fang",
+        "NICKNAME:Peng",
         "ORG:香港大学",
         "TITLE:计算机科学硕士 · AI 应用开发",
         "URL:https://peng-fang.github.io/namecard/",
