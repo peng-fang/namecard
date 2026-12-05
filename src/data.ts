@@ -35,8 +35,8 @@ export const profile = {
   roles: ["学生", "程序员", "连续创业者", "技术爱好者与极客"],
   summary:
     "从软件工程到计算机科学，从 AI 应用编程到产品创造。我正在持续学习、深入行业，并寻找值得长期投入的创业方向。",
-  github: "https://github.com/IvanKnev",
-  githubHandle: "IvanKnev",
+  github: "https://github.com/peng-fang",
+  githubHandle: "peng-fang",
   qq: "2210846296",
 };
 
@@ -46,7 +46,7 @@ export const identities: Identity[] = [
     title: "学生",
     description:
       "保持好奇，持续补全认知地图。学习不是阶段，而是一种工作方式。",
-    image: "./images/student.png",
+    image: "./images/student.webp",
     accent: "#d99b24",
   },
   {
@@ -54,7 +54,7 @@ export const identities: Identity[] = [
     title: "程序员",
     description:
       "用代码拆解问题，也用代码把想法变成可以真实体验的产品。",
-    image: "./images/programmer.png",
+    image: "./images/programmer.webp",
     accent: "#2997ff",
   },
   {
@@ -62,7 +62,7 @@ export const identities: Identity[] = [
     title: "连续创业者",
     description:
       "从一人公司出发，验证真实需求，打磨产品，再与优秀的人一起走得更远。",
-    image: "./images/founder.png",
+    image: "./images/founder.webp",
     accent: "#ff6b45",
   },
   {
@@ -70,7 +70,7 @@ export const identities: Identity[] = [
     title: "技术爱好者与极客",
     description:
       "探索 AI、软件与硬件的边界，在快速变化的技术浪潮里保持动手能力。",
-    image: "./images/geek.png",
+    image: "./images/geek.webp",
     accent: "#8d67ff",
   },
 ];
@@ -104,7 +104,7 @@ export const timeline: TimelineEntry[] = [
     tag: "AI Native",
   },
   {
-    period: "2026.07 起",
+    period: "下一站",
     title: "深入科技行业",
     description:
       "计划进入科技大厂实践，观察行业现状与 AI 科技进展，寻找有价值的创业切入点。",

@@ -6,18 +6,58 @@
     <meta name="theme-color" content="#f5f5f7" />
     <meta
       name="description"
-      content="彭方的个人电子名片：程序员、学生、连续创业者、技术爱好者与极客。"
+      content="彭方（Peng Fang）的个人电子名片：香港大学计算机科学硕士，学生、程序员、连续创业者、技术爱好者与极客。查看经历与技术履历，保存联系方式。"
     />
-    <meta property="og:title" content="彭方 | 个人电子名片" />
+    <meta name="author" content="彭方 Peng Fang" />
+    <link rel="canonical" href="https://peng-fang.github.io/namecard/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="彭方 · 个人电子名片" />
+    <meta property="og:url" content="https://peng-fang.github.io/namecard/" />
+    <meta property="og:title" content="彭方 · 个人电子名片 | Peng Fang" />
     <meta
       property="og:description"
-      content="学习 AI，观察科技，创造真正有用的产品。"
+      content="学生、程序员、连续创业者、技术爱好者与极客。学习 AI，观察科技，创造真正有用的产品。"
     />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="./public/images/programmer.png" />
+    <meta
+      property="og:image"
+      content="https://peng-fang.github.io/namecard/og-cover.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="彭方的个人电子名片封面" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="彭方 · 个人电子名片 | Peng Fang" />
+    <meta
+      name="twitter:description"
+      content="学生、程序员、连续创业者、技术爱好者与极客。学习 AI，观察科技，创造真正有用的产品。"
+    />
+    <meta
+      name="twitter:image"
+      content="https://peng-fang.github.io/namecard/og-cover.png"
+    />
     <link rel="icon" href="./public/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
     <link rel="stylesheet" href="./src/styles.css" />
-    <title>彭方 | 个人电子名片</title>
+    <title>彭方 · 个人电子名片 | Peng Fang</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "彭方",
+        "alternateName": "Peng Fang",
+        "url": "https://peng-fang.github.io/namecard/",
+        "image": "https://peng-fang.github.io/namecard/og-cover.png",
+        "jobTitle": "学生 / 程序员 / 连续创业者",
+        "description": "香港大学计算机科学硕士，关注 AI 应用、产品与创业。",
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "电子科技大学" },
+          { "@type": "CollegeOrUniversity", "name": "香港大学" }
+        ],
+        "sameAs": ["https://github.com/peng-fang"]
+      }
+    </script>
   </head>
   <body>
     <div class="site">
@@ -28,6 +68,24 @@
           <a href="#journey">经历</a>
           <a href="#resume">履历</a>
           <a href="#contact">联系</a>
+          <a
+            class="header-save"
+            href="./peng-fang.vcf"
+            download="彭方-名片.vcf"
+            title="下载电子名片，保存到手机通讯录"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+              />
+            </svg>
+            保存名片
+          </a>
           <div class="theme-picker" aria-label="选择网站主题">
             <button
               class="theme-dot"
@@ -79,11 +137,31 @@
           <p class="hero-summary reveal reveal-delay-three">
             从软件工程到计算机科学，从 AI 应用编程到产品创造。我正在持续学习、深入行业，并寻找值得长期投入的创业方向。
           </p>
+          <p class="availability reveal reveal-delay-three">
+            <span aria-hidden="true"></span>开放交流：AI 应用 · 产品 · 创业
+          </p>
           <div class="hero-actions reveal reveal-delay-three">
             <a class="button button-primary" href="#identity">认识我 <span aria-hidden="true">↓</span></a>
             <a
-              class="button button-ghost"
-              href="https://github.com/IvanKnev"
+              class="button button-ghost button-save"
+              href="./peng-fang.vcf"
+              download="彭方-名片.vcf"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path
+                  d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                />
+              </svg>
+              保存名片
+            </a>
+            <a
+              class="button button-ghost button-github"
+              href="https://github.com/peng-fang"
               target="_blank"
               rel="noreferrer"
             >
@@ -93,7 +171,7 @@
                   d="M12 .7A11.5 11.5 0 0 0 8.4 23c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.2 1.2a11.1 11.1 0 0 1 5.8 0C17 4.7 18 5 18 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.4-2.8 5.4-5.5 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .7Z"
                 />
               </svg>
-              GitHub
+              <span>GitHub</span>
             </a>
           </div>
           <div class="scroll-hint" aria-hidden="true">
@@ -129,7 +207,7 @@
                 <div class="identity-art">
                   <div class="image-fallback" aria-hidden="true"><span>PF</span></div>
                   <img
-                    src="./public/images/student.png"
+                    src="./public/images/student.webp"
                     alt="彭方作为学生的卡通插画"
                     loading="eager"
                     draggable="false"
@@ -146,7 +224,7 @@
                 <div class="identity-art">
                   <div class="image-fallback" aria-hidden="true"><span>PF</span></div>
                   <img
-                    src="./public/images/programmer.png"
+                    src="./public/images/programmer.webp"
                     alt="彭方作为程序员的卡通插画"
                     loading="lazy"
                     draggable="false"
@@ -163,7 +241,7 @@
                 <div class="identity-art">
                   <div class="image-fallback" aria-hidden="true"><span>PF</span></div>
                   <img
-                    src="./public/images/founder.png"
+                    src="./public/images/founder.webp"
                     alt="彭方作为连续创业者的卡通插画"
                     loading="lazy"
                     draggable="false"
@@ -180,7 +258,7 @@
                 <div class="identity-art">
                   <div class="image-fallback" aria-hidden="true"><span>PF</span></div>
                   <img
-                    src="./public/images/geek.png"
+                    src="./public/images/geek.webp"
                     alt="彭方作为技术爱好者与极客的卡通插画"
                     loading="lazy"
                     draggable="false"
@@ -259,7 +337,7 @@
             </article>
             <article class="timeline-card">
               <span class="timeline-node" aria-hidden="true">4</span>
-              <div class="timeline-meta"><span>2026.07 起</span><small>Next</small></div>
+              <div class="timeline-meta"><span>下一站</span><small>Next</small></div>
               <h3>深入科技行业</h3>
               <p>计划进入科技大厂实践，观察行业现状与 AI 科技进展，寻找有价值的创业切入点。</p>
             </article>
@@ -375,45 +453,144 @@
         <section class="contact-section section-shell" id="contact">
           <div class="contact-card">
             <div class="contact-glow"></div>
-            <p class="eyebrow">LET&apos;S BUILD SOMETHING</p>
-            <h2>下一件有趣的事，<br />也许可以一起创造。</h2>
-            <p class="contact-intro">
-              对 AI 应用、产品创新、软件与硬件创业感兴趣？欢迎和我交流。
-            </p>
-            <div class="contact-actions">
-              <a
-                class="contact-link"
-                href="https://github.com/IvanKnev"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span class="contact-icon">
-                  <svg aria-hidden="true" viewBox="0 0 24 24">
-                    <path
-                      fill="currentColor"
-                      d="M12 .7A11.5 11.5 0 0 0 8.4 23c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.2 1.2a11.1 11.1 0 0 1 5.8 0C17 4.7 18 5 18 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.4-2.8 5.4-5.5 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .7Z"
-                    />
-                  </svg>
-                </span>
-                <span><small>GitHub</small><strong>@IvanKnev</strong></span>
-                <span aria-hidden="true">↗</span>
-              </a>
-              <button class="contact-link" type="button" data-copy-qq="2210846296">
-                <span class="contact-icon">Q</span>
-                <span><small>QQ</small><strong>2210846296</strong></span>
-                <span aria-hidden="true">＋</span>
-              </button>
+            <div class="contact-layout">
+              <div class="contact-copy">
+                <p class="eyebrow">LET&apos;S BUILD SOMETHING</p>
+                <h2>下一件有趣的事，<br />也许可以一起创造。</h2>
+                <p class="contact-intro">
+                  对 AI 应用、产品创新、软件与硬件创业感兴趣？欢迎和我交流。
+                </p>
+                <div class="contact-actions">
+                  <a
+                    class="contact-link"
+                    href="https://github.com/peng-fang"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span class="contact-icon">
+                      <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path
+                          fill="currentColor"
+                          d="M12 .7A11.5 11.5 0 0 0 8.4 23c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.2 1.2a11.1 11.1 0 0 1 5.8 0C17 4.7 18 5 18 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.4-2.8 5.4-5.5 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .7Z"
+                        />
+                      </svg>
+                    </span>
+                    <span><small>GitHub</small><strong>@peng-fang</strong></span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <button class="contact-link" type="button" data-copy-qq="2210846296">
+                    <span class="contact-icon">Q</span>
+                    <span><small>QQ</small><strong>2210846296</strong></span>
+                    <span aria-hidden="true">＋</span>
+                  </button>
+                </div>
+                <p class="contact-footnote">点击 QQ 即可复制，也欢迎直接保存这张电子名片。</p>
+              </div>
+
+              <aside class="namecard" aria-label="彭方的电子名片">
+                <div class="namecard-head">
+                  <span class="namecard-avatar" aria-hidden="true">PF</span>
+                  <div class="namecard-person">
+                    <p class="namecard-name">彭方</p>
+                    <p class="namecard-en">PENG FANG · 电子名片</p>
+                  </div>
+                  <span class="namecard-status">
+                    <span aria-hidden="true"></span>开放交流
+                  </span>
+                </div>
+                <p class="namecard-roles">学生 · 程序员 · 连续创业者 · 技术爱好者</p>
+                <dl class="namecard-facts">
+                  <div>
+                    <dt>现在</dt>
+                    <dd>香港大学 · 计算机科学</dd>
+                  </div>
+                  <div>
+                    <dt>关注</dt>
+                    <dd>AI 应用 · 产品 · 创业</dd>
+                  </div>
+                  <div>
+                    <dt>GitHub</dt>
+                    <dd>@peng-fang</dd>
+                  </div>
+                </dl>
+                <div class="namecard-qr-row">
+                  <img
+                    alt="扫码打开彭方的电子名片"
+                    height="118"
+                    loading="lazy"
+                    src="./namecard-qr.svg"
+                    width="118"
+                  />
+                  <div>
+                    <strong>扫码打开这张名片</strong>
+                    <p>把电子名片分享给朋友，或直接保存到通讯录。</p>
+                    <code>peng-fang.github.io/namecard</code>
+                  </div>
+                </div>
+                <div class="namecard-actions">
+                  <a
+                    class="namecard-save"
+                    href="./peng-fang.vcf"
+                    download="彭方-名片.vcf"
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path
+                        d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                      />
+                    </svg>
+                    保存到通讯录
+                  </a>
+                  <button class="namecard-action" type="button" data-copy-link>
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path
+                        d="M10 13a5 5 0 0 0 7.1.1l2-2a5 5 0 0 0-7.1-7.1l-1.1 1.1M14 11a5 5 0 0 0-7.1-.1l-2 2A5 5 0 0 0 12 20l1.1-1.1"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                      />
+                    </svg>
+                    复制链接
+                  </button>
+                  <button
+                    class="namecard-action"
+                    type="button"
+                    data-share
+                    aria-label="分享这张电子名片"
+                  >
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                      <path
+                        d="M12 16V4m0 0 4 4m-4-4L8 8M5 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                      />
+                    </svg>
+                    分享
+                  </button>
+                </div>
+              </aside>
             </div>
           </div>
         </section>
       </main>
 
       <footer class="site-footer section-shell">
-        <p>© 2026 Peng Fang</p>
+        <p>© <span data-year>2026</span> Peng Fang</p>
         <p>保持好奇，持续创造。</p>
         <a href="#top">回到顶部 ↑</a>
       </footer>
     </div>
+
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
 
     <script>
       (function () {
@@ -588,6 +765,63 @@
             showCopied();
           });
         }
+
+        var toast = document.querySelector("[data-toast]");
+        var toastTimer = null;
+
+        function showToast(message) {
+          if (!toast) return;
+          toast.textContent = message;
+          toast.classList.add("is-visible");
+          if (toastTimer) window.clearTimeout(toastTimer);
+          toastTimer = window.setTimeout(function () {
+            toast.classList.remove("is-visible");
+          }, 2200);
+        }
+
+        function copyText(text) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            return navigator.clipboard.writeText(text).catch(function () {
+              fallbackCopy(text);
+            });
+          }
+          fallbackCopy(text);
+          return Promise.resolve();
+        }
+
+        Array.prototype.slice.call(document.querySelectorAll("[data-copy-link]")).forEach(function (button) {
+          button.addEventListener("click", function () {
+            copyText(window.location.href).then(function () {
+              showToast("名片链接已复制");
+            });
+          });
+        });
+
+        var shareButton = document.querySelector("[data-share]");
+        if (shareButton) {
+          shareButton.addEventListener("click", function () {
+            var payload = {
+              title: document.title,
+              text: "彭方的个人电子名片",
+              url: window.location.href,
+            };
+            if (navigator.share) {
+              navigator.share(payload).catch(function (error) {
+                if (error && error.name === "AbortError") return;
+                copyText(payload.url).then(function () {
+                  showToast("链接已复制，去分享给朋友吧");
+                });
+              });
+              return;
+            }
+            copyText(payload.url).then(function () {
+              showToast("链接已复制，去分享给朋友吧");
+            });
+          });
+        }
+
+        var yearLabel = document.querySelector("[data-year]");
+        if (yearLabel) yearLabel.textContent = String(new Date().getFullYear());
 
         function fallbackCopy(text) {
           var input = document.createElement("textarea");

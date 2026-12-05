@@ -1,0 +1,25 @@
+{
+  "name": "彭方 · 个人电子名片",
+  "short_name": "彭方",
+  "description": "彭方（Peng Fang）的个人电子名片：学生、程序员、连续创业者、技术爱好者与极客。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f7",
+  "theme_color": "#f5f5f7",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
